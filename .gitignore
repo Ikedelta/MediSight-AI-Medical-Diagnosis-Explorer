@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+venvs/
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+C:\Users\Ike\venvs/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# Database
+data/
+
+# Secrets
+*.env
+*.pem
+credentials.json
